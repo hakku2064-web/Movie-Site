@@ -12,7 +12,29 @@ const moviedetail=[{
     writers: "Scott Neustadter, Michael H. Weber",
     cast: "Joseph Gordon-Levitt, Zooey Deschanel, Geoffrey Arend, Chloë Grace Moretz",
     genres: ["Romance", "Comedy", "Drama"],
-    moods:"Emotional, Quirky, Bittersweet"
+    moods:"Emotional, Quirky, Bittersweet",
+    trailer:{
+        title:'Official Trailer',
+        duration:"1h 35m",
+        thumbnail:"https://i.pinimg.com/1200x/93/7c/bb/937cbbb73556bc041895ad70f83854af.jpg"
+    },
+    similarMovies:[
+        {
+      "id": 1,
+      "title": "High Fidelity",
+      "poster": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?q=80&w=400"
+    },
+    {
+      "id": 2,
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=400"
+    },
+    {
+      "id": 3,
+      "title": "Ruby Sparks",
+      "poster": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=400"
+    }
+    ]
 
 },{
     id:2,
@@ -29,6 +51,26 @@ const moviedetail=[{
     cast: "Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine",
     genres: ["Sci-Fi", "Adventure", "Drama"],
     moods: "Mind-Bending, Emotional, Visually Stunning",
-}]
+    trailer: {
+      title: "Official Trailer",
+      duration: "2:27",
+      thumbnail: "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=600"
+    },
+    similarMovies: [
+      { 
+        id: 2, 
+        title: "Inception", 
+        poster: "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?q=80&w=400" },
+      {
+        id: 3, 
+        title: "The Martian", 
+        poster: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=400" },
+      { 
+        id: 4, 
+        title: "Arrival", 
+        poster: "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=400" }
+    ]
+  },
+]
 
 export default moviedetail

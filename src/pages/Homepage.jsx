@@ -1,7 +1,7 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
-import MovieCard from '../Components/ui/MovieCard'
-import moviedetail from '../data/moviedetail'
+import { Link } from 'react-router-dom';
+import MovieCard from '../Components/ui/MovieCard';
+import moviedetail from '../data/moviedetail';
 import "../css/homepage.css"
 function Homepage() {
   return (
